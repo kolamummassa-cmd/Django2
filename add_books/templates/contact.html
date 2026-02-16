@@ -3,36 +3,112 @@
 <head>
     <meta charset="UTF-8">
     <title>CONTACT</title>
+
+    <!-- Bootstrap CSS -->
     <link rel="stylesheet" href="../../static/assets/styles/bootstrap/css/bootstrap.css">
-   <link rel="stylesheet" href="../../static/assets/styles/main.css">
+
+    <!-- Your CSS -->
+    <link rel="stylesheet" href="../../static/assets/styles/main.css">
+    <style>
+        .contact-form {
+
+    width: 400px;
+    padding: 20px;
+    background-color: #f8f9fa;
+    border-radius: 10px;
+    box-shadow: 0 0 10px gray;
+           
+
+}
+    </style>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg bg-body-tertiary">
-  <div class="container text-end">
 
-    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container">
+
+    <div class="collapse navbar-collapse">
+
+      <!-- Menu -->
       <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
         <li class="nav-item">
-          <a class="nav-link active" aria-current="page" href="#">About</a>
+          <a class="nav-link active" href="#">About</a>
         </li>
+
         <li class="nav-item">
-          <a class="nav-link active" aria-current="page" href="#">Book Details</a>
+          <a class="nav-link active" href="#">Book Details</a>
         </li>
+
         <li class="nav-item">
           <a class="nav-link" href="#">Book List</a>
         </li>
+
         <li class="nav-item">
           <a class="nav-link" href="#">Contact</a>
         </li>
+
       </ul>
-            <button class="btn btn-outline-success" type="submit">Log in</button>
+
+      <!-- Button -->
+      <button class="btn btn-outline-success" type="submit">
+        Log in
+      </button>
 
     </div>
-    </div>
 
-
+  </div>
 </nav>
 
-<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d63821.1236255374!2d36.8449842331543!3d-1.2816097171325112!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x182f1c809869d64b%3A0x199b5604a77f13f5!2sKaren%2C%20Nairobi!5e0!3m2!1sen!2ske!4v1771218495645!5m2!1sen!2ske" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+<!-- FORM SECTION -->
+<div class="container mt-4">
+
+  <div class="row">
+
+    <!-- FORM -->
+    <div class="col-md-6">
+
+      <form class = "contact-form">
+
+        <h2>Input your details</h2>
+
+        <div class="mb-3">
+          <label>Name</label>
+          <input class="form-control" type="text">
+        </div>
+
+        <div class="mb-3">
+          <label>Email</label>
+          <input class="form-control" type="email">
+        </div>
+
+        <div class="mb-3">
+          <label>Suggestion</label>
+          <textarea class="form-control"></textarea>
+        </div>
+
+        <button class="btn btn-primary">
+          Submit
+        </button>
+
+      </form>
+
+    </div>
+
+
+    <!-- MAP -->
+    <div class="col-md-6">
+
+     <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31910.127923602675!2d36.671125003603976!3d-1.3159717604686194!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x182f1c809869d64b%3A0x199b5604a77f13f5!2sKaren%2C%20Nairobi!5e0!3m2!1sen!2ske!4v1771258128242!5m2!1sen!2ske" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+    </div>
+
+  </div>
+
+</div>
+
+
 </body>
 </html>

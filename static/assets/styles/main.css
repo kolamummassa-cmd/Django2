@@ -1,0 +1,125 @@
+*{
+    margin: 0px;
+    padding: 0px;
+
+}
+
+#yo{
+    color: orangered;
+    text-decoration: underline;
+    text-align: center;
+    font-weight: bold;
+    font-size: 40px;
+}
+p{
+    background-color: black;
+    color: #fff;
+    text-align: center;
+    font-size: 30px;
+    padding: 20px;
+    border-radius: 30px;
+    margin-left: 80px;
+    margin-right: 80px;
+
+}
+body{
+    background-color: aqua;
+}
+.p1,.p2,.p3,.p4 {
+    background-color: dimgray;
+}
+.p5{
+    margin-bottom: 50px;
+}
+#more{
+     color: orangered;
+    text-decoration: underline;
+    text-align: center;
+    font-weight: bold;
+    font-size: 35px;
+}
+button{
+    color: red;
+    background-color: transparent;
+    border: none;
+    font-size: 30px;
+    font-weight: bold;
+    padding: 10px;
+    transition: 0.5s ease;
+
+}
+.button{
+    justify-content: right;
+    text-align: right;
+    margin-right: 150px;
+    margin-bottom: 30px
+}
+button:hover{
+    background-color: #3dd5f3;
+    border-radius: 30px;
+
+}
+.table1{
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+
+}
+th, td{
+    border: 2px solid black;
+    padding: 15px;
+    background-color: #fff;
+}
+th{
+    background-color: #1a1d20;
+    color: #fff;
+    text-align: center;
+}
+.form1{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    /*border: 1px solid black;*/
+    width: 450px;
+    padding: 30px;
+    /*background-color: #8bb9fe;*/
+    backdrop-filter: blur(8px);
+    box-shadow: 10px 10px 100px 0px rgba(0,0,0,0.5);
+    border-radius: 25px;
+
+}
+input{
+    margin-bottom: 30px;
+    width: 100%;
+    padding: 15px;
+    border-radius: 25px;
+    background-color: greenyellow;
+}
+.but{
+    padding: 10px;
+    width: 50%;
+    text-align: center;
+    border-radius: 40px;
+    display: block;
+    margin: 0 auto;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 20px;
+    color: black;
+    background-color: lawngreen;
+    transition: 0.3s;
+}
+.but:hover{
+    background-color: darkgreen;
+    color: white;
+}
+a {
+    text-decoration: none;
+}
+.h1{
+    text-align: center;
+    font-family: Arial;
+    color: orangered;
+    margin-bottom: 30px;
+}

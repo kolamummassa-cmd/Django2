@@ -1,37 +1,10 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>BOOK LIST</title>
-    <link rel="stylesheet" href="../../static/assets/styles/bootstrap/css/bootstrap.css">
-   <link rel="stylesheet" href="../../static/assets/styles/main.css">
-</head>
-<body>
-<nav class="navbar navbar-expand-lg bg-body-tertiary">
-  <div class="container text-end">
+{% extends 'base.html' %}
 
-    <div class="collapse navbar-collapse" id="navbarSupportedContent">
-      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-        <li class="nav-item">
-          <a class="nav-link active" aria-current="page" href="#">About</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link active" aria-current="page" href="#">Book Details</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="#">Book List</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="#">Contact</a>
-        </li>
-      </ul>
-            <button class="btn btn-outline-success" type="submit">Log in</button>
+{% block title %}
+    Book_list - Book store
+{% endblock %}
+{% block content %}
 
-    </div>
-    </div>
-
-
-</nav>
 
 <table class = "table1">
   <tr>
@@ -72,5 +45,5 @@
     <td>A beginner-friendly programming book that explains Python concepts, problem-solving techniques, and real-world applications.</td>
   </tr>
 </table>
-</body>
-</html>
+
+{% endblock %}

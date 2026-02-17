@@ -1,37 +1,12 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>About</title>
-    <link rel="stylesheet" href="../../static/assets/styles/main.css">
-    <link rel="stylesheet" href="../../static/assets/styles/bootstrap/css/bootstrap.css">
-</head>
-<body>
-<nav class="navbar navbar-expand-lg bg-body-tertiary">
-  <div class="container text-end">
+{% extends 'base.html' %}
 
-    <div class="collapse navbar-collapse" id="navbarSupportedContent">
-      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-        <li class="nav-item">
-          <a class="nav-link active" aria-current="page" href="#">About</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link active" aria-current="page" href="#">Book Details</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="#">Book List</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="#">Contact</a>
-        </li>
-      </ul>
-            <button class="btn btn-outline-success" type="submit">Log in</button>
-
-    </div>
-    </div>
+{% block title %}
+    About - Book store
+{% endblock %}
 
 
-</nav>
+{% block content %}
+
 <div class="container mt-4 mb-5">
 <div id="carouselExample" class="carousel slide">
   <div class="carousel-inner">
@@ -53,7 +28,7 @@
     <span class="carousel-control-next-icon" aria-hidden="true"></span>
     <span class="visually-hidden">Next</span>
   </button>
-    <script src = "/static/assets/styles/bootstrap/js/bootstrap.bundle.js"></script>
+   
 </div>
 </div>
 
@@ -77,5 +52,4 @@
   <br> aliquid eveniet necessitatibus odit sunt tempore, vel. Esse impedit porro provident quam ut vitae voluptate. Amet, neque nostrum.</p>
 
 
-</body>
-</html>
+{% endblock %}
